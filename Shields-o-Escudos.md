@@ -8,4 +8,5 @@ Cada Shield de Arduino debe tener el mismo factor de forma que el standard de Ar
 
 Debemos tener en cuenta que cuando instalemos un shield, habrá que leer su documentación que nos dirá si inhabilita algunas de las I/O o si usa un bus y que requisitos tiene para su utilización. Generalmente las shields vienen con un ejemplo o una librería para su uso.
 
+(Listado e info de Shields)[http://shieldlist.org/]
 (Fuente)[https://aprendiendoarduino.wordpress.com/2015/03/23/shields-para-arduino/]
