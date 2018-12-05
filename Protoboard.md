@@ -7,7 +7,7 @@ Los buses tienen conexión y por ende conducen a todo lo largo (aunque algunos f
 dividen ese largo en dos partes). Las líneas rojas y azules te indican como conducen los
 buses. No existe conexión física entre ellos es decir, no hay conducción entre las líneas rojas y azules.
 
-Ejemplo de protoboard sin conexiones intermedias
+Ejemplo de protoboard sin conexiones intermedias  
 ![Esquema Conexiones Protoboard Dividido](https://i.gyazo.com/84e4ba4d2228b0ee2e88d0b4214e6555.png)
 
 Mal uso del protoboard  
