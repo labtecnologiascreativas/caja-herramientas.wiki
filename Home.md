@@ -1,1 +1,1 @@
-Welcome to the caja-herramientas wiki!
+Bienvenidxs a la wiki!
