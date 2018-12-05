@@ -5,4 +5,4 @@ Proviene del término en inglés free software, que presenta ambigüedad entre l
 
 Un programa informático es software libre si otorga a los usuarios de manera adecuada las denominadas cuatro libertades (libertad de usar, estudiar, distribuir y mejorar). De lo contrario no se trata de software libre. Existen diversos esquemas de distribución que no son libres, y si bien podemos distinguirlos sobre la base de cuánto les falta para llegar a ser libres, su uso bien puede ser considerado contrario a la ética en todos los casos por igual.
 
-[Fuente](https://es.wikipedia.org/wiki/Software_libre)
+[Fuente: Wikipedia](https://es.wikipedia.org/wiki/Software_libre)
