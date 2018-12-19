@@ -2,6 +2,7 @@ Bienvenidxs a la wiki!
 
 ### Glosario
 #### Programacion
+- [IDE](https://github.com/labtecnologiascreativas/caja-herramientas/wiki/IDE)
 - [Lenguage de programacion](https://github.com/labtecnologiascreativas/caja-herramientas/wiki/Lenguaje-de-programaci%C3%B3n)
 - [Librerias](https://github.com/labtecnologiascreativas/caja-herramientas/wiki/Librerias)
 - [Librerias Arduino](https://github.com/labtecnologiascreativas/caja-herramientas/wiki/Libreria-Arduino)
