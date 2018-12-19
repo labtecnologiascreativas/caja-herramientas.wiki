@@ -1,4 +1,5 @@
- Las librerías normalmente incluyen los siguientes archivos comprimidos en un archivo ZIP: * Un archivo .cpp (código fuente de C++). * Un archivo .h o encabezado de C. * Un archivo Keywords.txt. * Muy posiblemente la librería incluye un archivo readme con información adicional sobre la librería para el desarrollador. * Directorio de sketch de ejemplo (opcional). * Archivo de metadatos library.properties En la siguiente imagen vemos el contenido de la librería NewPing (que maneja varios sensores ultrasónicos) y como están organizados sus archivos:
+Las [Librerias](https://github.com/labtecnologiascreativas/caja-herramientas/wiki/Librerias)
+ normalmente incluyen los siguientes archivos comprimidos en un archivo ZIP: * Un archivo .cpp (código fuente de C++). * Un archivo .h o encabezado de C. * Un archivo Keywords.txt. * Muy posiblemente la librería incluye un archivo readme con información adicional sobre la librería para el desarrollador. * Directorio de sketch de ejemplo (opcional). * Archivo de metadatos library.properties En la siguiente imagen vemos el contenido de la librería NewPing (que maneja varios sensores ultrasónicos) y como están organizados sus archivos:
 
   ![Directorio de una librería de arduino](https://www.geekfactory.mx/wp-content/uploads/2014/01/tutorial_instalar_librería_arduino_directorio.png "Directorio de una librería de arduino")  
 
