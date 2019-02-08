@@ -1,0 +1,11 @@
+Una señal eléctrica es un tipo de señal generada por algún fenómeno electromagnético. Estas señales pueden ser de dos tipos: analógicas, si varían de forma continua en el tiempo, o digitales si varían de forma discreta (con parámetros que presentan saltos de un valor al siguiente; por ejemplo los valores binarios 0 y 1).
+
+Una señal eléctrica puede definirse de dos maneras:
+
+La diferencia de potencial (o tensión) entre dos puntos cargados eléctricamente en el transcurrir del tiempo
+La variación de la corriente en el transcurrir del tiempo en analizar la corriente que pasa por un conductor
+La señal puede generarse artificialmente por un circuito electrónico (oscilador). Sin embargo, en la mayoría de las aplicaciones prácticas, la señal eléctrica representa la variación de otra magnitud física en el transcurrir del tiempo, convertida en electricidad por un transductor. Se considera como señal la información útil para el circuito. Cualquier información indeseada, inútil o dañina, introducida involuntariamente en el sistema, es considerada ruido.
+
+Por ejemplo, en un amplificador de sonido: la persona habla en un micrófono, que es el transductor. El micrófono convierte las ondas sonoras en una tensión variable que puede ser medida entre los hilos del micrófono. Esta variación en la tensión corresponde exactamente a la frecuencia de oscilación de las ondas sonoras emitidas. Es la señal eléctrica pura. Pero, al medirse la tensión en un punto avanzado en el circuito, se puede percibir, por ejemplo, que la red eléctrica de la sala "contaminó" la señal, es decir, por efecto de la inducción electromagnética sobre los conductores del circuito, se sumó a la señal original una variación de tensión con la frecuencia de oscilación de la red. Esta interferencia indeseada de la red es ruido. Cuando el circuito entrega la señal amplificada al altavoz (nuestro transductor de salida), la interferencia fue amplificada junta, y será percibida como un sonido grave al fondo de la voz.
+
+Hay muchas otras fuentes de ruidos que pueden afectar la señal eléctrica, como descargas atmosféricas y rayos cósmicos.
