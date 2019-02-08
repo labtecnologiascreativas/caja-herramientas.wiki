@@ -1,0 +1,5 @@
+La conductividad eléctrica (símbolo σ) es la medida de la capacidad de un material o sustancia para dejar pasar la corriente eléctrica a través de él.1​ La conductividad depende de la estructura atómica y molecular del material. Los metales son buenos conductores porque tienen una estructura con muchos electrones con vínculos débiles, y esto permite su movimiento. La conductividad también depende de otros factores físicos del propio material, y de la temperatura.
+
+La conductividad es la inversa de la resistividad (símbolo ρ); por tanto, {\displaystyle \sigma =1/\rho } {\displaystyle \sigma =1/\rho }, y su unidad es el S/m (siemens por metro) o Ω−1·m−1. Usualmente, la magnitud de la conductividad es la proporcionalidad entre el campo eléctrico {\displaystyle \mathbf {E} } {\displaystyle \mathbf {E} } y la densidad de corriente de conducción {\displaystyle \mathbf {J} } {\mathbf  {J}}:
+
+{\displaystyle \mathbf {J} =\sigma \mathbf {E} } {\displaystyle \mathbf {J} =\sigma \mathbf {E} }
